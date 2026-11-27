@@ -1,0 +1,14 @@
+#!/sbin/sh
+# MindTheGapps icin gecici duzeltme: /dev/block/bootdevice/by-name/system kisayolu (RAM'de, kalici degil)
+OUTFD=$2
+p() { echo "ui_print $1" > /proc/self/fd/$OUTFD; echo "ui_print" > /proc/self/fd/$OUTFD; }
+S=$(readlink -f $(ls /dev/block/platform/*/by-name/SYSTEM 2>/dev/null | head -1))
+if [ -b "$S" ]; then
+  mkdir -p /dev/block/bootdevice/by-name
+  ln -sf "$S" /dev/block/bootdevice/by-name/system
+  p "Duzeltme tamam: system -> $S"
+else
+  p "SYSTEM bolumu bulunamadi, duzeltme atlandi"
+fi
+umount /system 2>/dev/null; umount /system_root 2>/dev/null; umount /mnt/system 2>/dev/null
+exit 0

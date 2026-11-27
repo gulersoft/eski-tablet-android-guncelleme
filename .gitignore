@@ -1,0 +1,18 @@
+# Cihaz yedekleri ve kimlik bilgisi iceren dosyalar ASLA yuklenmez
+*.img
+*.tar
+*.tar.md5
+*.zip
+*.apk
+*.ab
+*.win*
+*.sha2
+yedek*/
+ham_*/
+twrp_yedek/
+firmware/
+indirilenler/
+.DS_Store
+
+# Kendi hazirladigimiz kucuk duzeltme paketi paylasilir
+!araclar/gapps_duzeltme.zip

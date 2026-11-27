@@ -4,6 +4,8 @@
 adım adım rehberler, betikler ve küçük düzeltme paketleri.
 Amaç: resmi **YouTube** uygulamasının yeniden çalışması, tabletin hızlanması ve güncel güvenlik yamaları.
 
+📖 **Adım adım anlatım (blog yazısı):** [Eski Tablete Android 13 Kurulumu: Galaxy Tab S2 Adım Adım Rehber](https://serdarguler.com/2026/eski-tablete-android-13-kurulumu/)
+
 Tüm işlemler **bir Mac** ile yapıldı. Windows'a gerek yok. Kullanılan araçlar:
 - `adb`: Google'ın resmi aracı.
 - `Heimdall`: Samsung için açık kaynak yazma aracı.
